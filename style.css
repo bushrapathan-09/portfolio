@@ -1,0 +1,45 @@
+:root{
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --accent:#0b63b8;
+  --text:#222;
+  --muted:#555;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+
+/* Header */
+.site-header{background:#fff;box-shadow:0 1px 6px rgba(0,0,0,0.06);position:sticky;top:0;z-index:10}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+#nav{display:flex}
+#nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+#nav a{text-decoration:none;color:var(--text)}
+#nav-toggle{display:none;background:none;border:0;font-size:1.4rem}
+
+/* Hero */
+.hero{padding:3rem 0;text-align:left}
+.hero h1{margin:0 0 .5rem;font-size:2rem}
+.btn{display:inline-block;margin-top:1rem;padding:.6rem 1rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+
+/* About & Projects */
+.about,.projects,.contact{background:transparent;padding:2rem 0}
+.skills{display:flex;gap:.5rem;padding:0;margin-top:.5rem}
+.skills li{background:#fff;padding:.4rem .6rem;border-radius:6px;list-style:none;border:1px solid #eee}
+.project-card{display:grid;grid-template-columns:1fr 2fr;gap:1rem;background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 6px 20px rgba(16,24,40,0.04)}
+.project-card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.project-links a{margin-right:.6rem;text-decoration:none;color:var(--accent)}
+
+/* Footer */
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted);font-size:.9rem;margin-top:2rem}
+
+/* Responsive */
+@media(max-width:750px){
+  #nav{display:none}
+  #nav.open{display:block;background:#fff;position:absolute;right:1rem;top:64px;padding:1rem;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.08)}
+  #nav ul{flex-direction:column}
+  #nav-toggle{display:block}
+  .project-card{grid-template-columns:1fr}
+  .hero{text-align:center}
+}
