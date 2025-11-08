@@ -1,82 +1,118 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Bushra Pathan — Portfolio</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <title>Bushra Pathan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css" />
+
 </head>
 <body>
+
+  <!-- Bubbles background -->
+  <div class="bubbles" aria-hidden="true"></div>
+
+  <!-- Small center popup (welcome / thank you) -->
+  <div id="center-popup" class="center-popup" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
   <header class="site-header">
-    <div class="container">
-      <a class="logo" href="#">Bushra</a>
-      <button id="nav-toggle" aria-label="Open navigation">☰</button>
-      <nav id="nav">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
+    <nav class="container nav">
+      <div class="brand">
+        <span class="logo">Bushra</span>
+        <span class="logo-sub">Pathan</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero container">
-      <h1>Hi, I'm Bushra Pathan</h1>
-      <p>SY B.Sc. (Computer Science) — Web developer & intern at Tech2Secure. I build web interfaces and simple automations.</p>
-      <a class="btn" href="#projects">See my work</a>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="container about">
-      <h2>About</h2>
-      <p><p>I have completed my Bachelor's in Computer Science. During my internship at Tech2Secure I worked on the Mahakumbh Portal. Skills: HTML, CSS, JavaScript, Git, Google Sheets automation.</p>
-.</p>
-      <ul class="skills">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Git & GitHub</li>
-      </ul>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="container projects">
-      <h2>Projects</h2>
-
-      <article class="project-card">
-        <img src="assets/project1-screenshot.png" alt="Mahakumbh Portal screenshot" />
-        <div class="project-info">
-          <h3>Mahakumbh Portal</h3>
-          <p>Mahakumbh Portal is an event information and management portal with visitor info, schedules, and volunteer registration (internship project). I worked on the frontend and some integration/automation tasks.</p>
-          <p><strong>Tech:</strong> HTML, CSS, JavaScript, Google Sheets, n8n (optional)</p>
-          <div class="project-links">
-            <!-- Replace with your actual links -->
-            <a href="https://github.com/YOUR_USERNAME/mahakumbh-portal" target="_blank">Code</a>
-            <a href="#" target="_blank">Live demo</a>
-          </div>
-        </div>
-      </article>
-
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="container contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank">My LinkedIn</a></p>
-      <div class="socials">
-        <a href="https://github.com/YOUR_USERNAME" target="_blank">GitHub</a>
+  <!-- HERO -->
+  <section id="home" class="hero container">
+    <div class="hero-left">
+      <h1 class="hero-title"><strong>Hi, I'm <span class="name-highlight">Bushra Pathan</span></strong></h1>
+      <p class="typing" id="typed-line">B.Sc. Computer Science — Web Developer & Automation Enthusiast</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#projects">🚀 View Projects</a>
+        <a class="btn ghost" href="#contact">Contact Me</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="site-footer">
-    <div class="container">© <span id="year"></span> Bushra Pathan — Built with ❤️</div>
+  <!-- ABOUT + PROFILE (separate) -->
+  <section id="about" class="about-section container">
+    <!-- ABOUT CARD -->
+    <div class="about-card">
+      <h2>About Me ✨</h2>
+      <p>
+        I am <strong>Bushra Pathan</strong>, a Computer Science graduate focused on building clean, responsive web interfaces and automation solutions.
+        I enjoy converting ideas into well-designed, user-friendly sites and workflows.
+      </p>
+      <p>
+        Internship: <strong>Tech2Secure</strong> — worked on <strong>Mahakumbh Portal</strong> (event management platform) where I handled frontend UI and automation integration.
+      </p>
+      <p class="about-links">
+        <a href="https://github.com/bushrapathan-09" target="_blank">GitHub</a> •
+        <a href="https://www.linkedin.com/in/bushra-pathan-099905370/" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+
+    <!-- PROFILE CIRCLE (separate) -->
+    <aside class="profile-side">
+      <div class="profile-circle">
+        <!-- Put female-avatar.png in same folder -->
+        <img src="female-avatar.png" alt
+      </div>
+      <div class="profile-name">Bushra Pathan</div>
+    </aside>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="card container">
+    <h2>Skills</h2>
+    <div class="skills-box">
+      <button class="skill" data-info="🏗️ HTML — Builds the page structure.">HTML</button>
+      <button class="skill" data-info="🎨 CSS — Styles layouts & visuals.">CSS</button>
+      <button class="skill" data-info="⚡ JavaScript — Adds interactivity.">JavaScript</button>
+      <button class="skill" data-info="🌐 GitHub — Version control & hosting.">GitHub</button>
+      <button class="skill" data-info="🤖 n8n — Automates workflows.">Automation</button>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="card container">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Mahakumbh Portal 🌐</h3>
+      <p>Event information & management website — Frontend UI + Automation integration.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="card container">
+    <h2>Contact</h2>
+    <p>📧 <a href="mailto:bushrapathan704@gmail.com">bushrapathan704@gmail.com</a></p>
+    <p>🔗 <a href="https://github.com/bushrapathan-09" target="_blank">GitHub</a> • <a href="https://www.linkedin.com/in/bushra-pathan-099905370/" target="_blank">LinkedIn</a></p>
+  </section>
+
+  <!-- THANK YOU -->
+  <section class="thankyou container">
+    <h2>Thank You ❤️</h2>
+    <p>Made with ❤️ by <strong>Bushra Pathan</strong></p>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© 2025 Bushra Pathan • Built with ❤️ using HTML, CSS & JS</div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="script.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
